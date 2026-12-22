@@ -543,6 +543,23 @@ _728x90_
 /ajs?zoneid=
 /track/pageviews/*
 /pageview.js
+/pix/ads/*$image
+/admanager.js$script
+/asg_embed.js
+##.leaderboard-ad-component
+##a[href^="https://x.com/share?"]
+##[data-asg-ins]
+##.happy-footer
+##.happy-header-mobile
+##.happy-inside-player
+##.happy-under-player
+##.happy-under-player-mobile
+##.adthrive-sidebar
+##[title="Share on LinkedIn"]
+##[title="Share on Reddit"]
+##a[href^="https://www.google.com/preferences/source?q="]
+##button[aria-label="Share on Facebook"]
+##button[title="Share on Facebook"]
 ##.billboard-ad
 ##.desktop-ad
 ##.mobile-ad
@@ -5973,6 +5990,8 @@ mundokodi.com###header-text-nav-wrap
 !
 ! ------ nexusmods.com ------
 !
+nexusmods.com###freeTrialBanner
+nexusmods.com###nonPremiumBanner
 nexusmods.com##free-trial-banner
 nexusmods.com##+js(adjust-setInterval, remaining--;)
 nexusmods.com##[data-testid="ad-container-player"]
@@ -6556,18 +6575,14 @@ sport.es##.popup-location
 !
 ! ------ profesionalreview ------
 !
-profesionalreview.com###footer-widgets-container
-profesionalreview.com###share-buttons-bottom
-profesionalreview.com##[class*="__lxG__"]
-profesionalreview.com##.stream-item
-profesionalreview.com###cl-consent
-profesionalreview.com##body:style(background-image:none!important;)
-profesionalreview.com###ez-toc-container
-profesionalreview.com##.theiaStickySidebar
-profesionalreview.com##.sidebar
-profesionalreview.com##.shadow
-profesionalreview.com##.ss-ic
-profesionalreview.com##[id*="background-stream-cover"]
+profesionalreview.com##.prch-skin
+profesionalreview.com##.prch-hueco
+profesionalreview.com##.prch-lateral
+profesionalreview.com##.prch-banda
+profesionalreview.com##.prch-temas
+profesionalreview.com##.pr-anuncio-google
+profesionalreview.com##.prch-google
+profesionalreview.com##.prch-pie-e
 !
 ! ------ pspstation.org ------
 !
@@ -6588,6 +6603,8 @@ razorman.net##.share-links
 !
 ! ------ reddit ------
 !
+reddit.com##faceplate-tracker[noun="static_left_rail_banner"]
+reddit.com##+js(prevent-setTimeout, '{e(n,t,r)}', 30000)
 reddit.com##+js(prevent-addEventListener, touchmove)
 reddit.com##+js(prevent-addEventListener, block-body-scrolling)
 reddit.com##+js(prevent-fetch, url:/^https:\/\/www\.reddit\.com$/ method:post)
@@ -8137,3 +8154,7 @@ elitegoltv.org,extremotvplay.com,tarjetarojatv.org,pirlotv.soccer,pirlotvonline.
 ||ziffstatic.com/pg/
 ||confiant-integrations.net^
 ||pg.ignimgs.com/pogoadkit.js
+||html-load.com^$ping
+||pi.reddit.com^
+||lovingsiren.com/wp-content/uploads/*/click-here.gif
+||pop.lovingsiren.com^
